@@ -1,34 +1,23 @@
 <!DOCTYPE html>
-<html>
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width">
-    <title>Add react by CDN</title>
-    <link href="style.css" rel="stylesheet" type="text/css" />
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home</title>
 
-    <!-- Note: when deploying, replace "development.js" with "production.min.js". -->
-    <script src="https://unpkg.com/react@18/umd/react.development.js" crossorigin></script>
-    <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js" crossorigin></script>
-  </head>
-  <body>
-    <div id="root"></div>
-    <div id="root2"></div>
+  <link rel="stylesheet"
+    href="https://stackpath.bootstrapcdn.com/bootstrap/4.2.1/css/bootstrap.min.css">
 
-    <!-- Add the following -->
+  <link rel="stylesheet" href="style.css?v=2">
 
-    <div>
-      <p>Message 1</p>
-      <span class="button" data-message-id="1"></span>
-    </div>
-    <div>
-      <p>Message 2</p>
-      <span class="button" data-message-id="2"></span>
-    </div>
-    <div>
-      <p>Message 3</p>
-      <span class="button" data-message-id="3"></span>
-    </div>
+  <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+  <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+</head>
+<body>
+  <div id="root"></div>
 
-    <script src="script.js"></script>
-  </body>
+  <script type="text/babel" src="template.js"></script>
+  <script type="text/babel" src="script.js"></script>
+</body>
 </html>

@@ -1,0 +1,17 @@
+
+body {
+  margin: 0;
+  font-size: 16px;
+  background-color: #ffffff;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.page-content {
+  flex: 1;
+  width: 100%;
+}
